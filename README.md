@@ -4,7 +4,7 @@ Downloads for the Terrain Synth by [Conductive Labs](https://conductivelabs.com)
 
 ## Patch bundles
 
-- [Limbic Bits](https://github.com/Barilium8/terrain-synth-downloads/releases/download/limbic-bits/Limbic-Bits-Patches-SL1.zip): 40 patches by Limbic Bits
+- [Sonic Landscapes 1 (SL1) by Limbic Bits](https://github.com/Barilium8/terrain-synth-downloads/releases/download/limbic-bits/Limbic-Bits-Patches-SL1.zip): 40 patches. [Watch the video](https://www.youtube.com/watch?v=twTRCyo_Jx0)
 
 ## How to install a patch bundle
 
